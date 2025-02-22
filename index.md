@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Abhirupa Saha
-tagline: PhD student at Georgia Tecg
+tagline: PhD student at Georgia Tech
 description: ECE student
 ---
 
