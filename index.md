@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Abhirupa Saha
-tagline: PhD Student @ Georgia Tech | Applied Photonics | Metasurface & Nanophotonics
+tagline: PhD Student @ Georgia Tech
 description: ECE student
 ---
 
