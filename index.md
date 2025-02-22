@@ -4,7 +4,7 @@ title: Abhirupa Saha
 tagline: PhD student at Georgia Tech
 description: ECE student
 ---
-
+<!-- 
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -22,7 +22,7 @@ description: ECE student
       <div class="container">
         <a class="navbar-brand" href="#">Abhirupa Saha</a>
       </div>
-    </nav>
+    </nav> -->
 
     <div class="container">
       <header class="mt-4">
@@ -76,5 +76,5 @@ description: ECE student
         <p>&copy; 2025 Abhirupa Saha | Designed with passion for photonics and nanotechnology.</p>
       </footer>
     </div>
-  </body>
-</html>
+  <!-- </body>
+</html> -->
