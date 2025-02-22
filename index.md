@@ -1,11 +1,11 @@
 ---
 layout: page
 title: Abhirupa Saha
-tagline: PhD student at Georgia Tech
+tagline: PhD Student @ Georgia Tech | Applied Photonics | Metasurface & Nanophotonics
 description: ECE student
 ---
 
-<!DOCTYPE html>
+<!-- <!DOCTYPE html> -->
 <html lang="en">
   <head>
     <meta charset="utf-8">
@@ -18,11 +18,6 @@ description: ECE student
     <link href="assets/css/style.css" rel="stylesheet">
   </head>
   <body>
-    <nav class="navbar navbar-expand-lg navbar-light bg-light">
-      <div class="container">
-        <a class="navbar-brand" href="#">Abhirupa Saha</a>
-      </div>
-    </nav>
 
     <div class="container">
       <header class="mt-4">
