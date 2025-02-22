@@ -21,8 +21,8 @@ description: ECE student
 
     <div class="container">
       <header class="mt-4">
-        <h1>Abhirupa Saha</h1>
-        <p class="lead">PhD Student | Applied Photonics | Metasurface & Nanophotonics</p>
+        <!-- <h1>Abhirupa Saha</h1> -->
+        <p class="lead">Applied Photonics | Metasurface & Nanophotonics</p>
         <p><a href="mailto:abhirupasaha@gatech.edu">abhirupasaha@gatech.edu</a> | <a href="https://sahaabhirupa.github.io">Website</a> | <a href="https://www.linkedin.com/in/abhirupa-saha-404808111">LinkedIn</a></p>
       </header>
       
