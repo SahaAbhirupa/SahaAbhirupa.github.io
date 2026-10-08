@@ -96,6 +96,17 @@ title: Abhirupa Saha
     .job ul { margin: 10px 0 0; padding-left: 20px; }
     .job li { margin: 6px 0; }
 
+    .job { grid-template-columns: 130px 1fr 110px; }
+    .job .logo { display: flex; align-items: center; justify-content: center; }
+    .logo img { max-width: 100%; max-height: 56px; }
+    .logo .apple { width: 40px; height: 48px; background: var(--text);
+      -webkit-mask: url(/assets/logos/apple.svg) center / contain no-repeat; mask: url(/assets/logos/apple.svg) center / contain no-repeat; }
+    .affil { display: flex; align-items: center; gap: 28px; padding: 6px 0 4px; color: var(--muted); font-size: 13px; }
+    .affil .logo-sm { height: 30px; display: flex; align-items: center; }
+    .affil img { height: 100%; }
+    .affil .apple { width: 24px; height: 30px; background: var(--muted);
+      -webkit-mask: url(/assets/logos/apple.svg) center / contain no-repeat; mask: url(/assets/logos/apple.svg) center / contain no-repeat; }
+
     .grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
     .proj h3 { margin: 0 0 6px; font-size: 1.05rem; }
     .proj p { margin: 0; color: var(--muted); font-size: 15px; }
@@ -130,6 +141,7 @@ title: Abhirupa Saha
       .stats { grid-template-columns: repeat(2, 1fr); }
       .grid2 { grid-template-columns: 1fr; }
       .job, .earlier li, .skill { grid-template-columns: 1fr; gap: 4px; }
+      .job .logo { display: none; }
       .job .when { padding-top: 0; }
       nav .name { display: none; }
     }
@@ -163,6 +175,10 @@ title: Abhirupa Saha
         <a class="btn" href="https://www.linkedin.com/in/abhirupa-saha-404808111" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a class="btn" href="https://scholar.google.com/citations?hl=en&amp;user=-OBTxW8AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
       </div>
+      <div class="affil" style="margin-top:22px">
+        <span>PhD at</span><span class="logo-sm"><img src="/assets/logos/georgiatech.svg" alt="Georgia Tech"></span>
+        <span>Previously at</span><span class="logo-sm"><span class="apple" role="img" aria-label="Apple"></span></span>
+      </div>
     </div>
   </header>
 
@@ -187,6 +203,7 @@ title: Abhirupa Saha
             <li>Refined measurement protocols to assess design tolerance and robustness.</li>
           </ul>
         </div>
+        <div class="logo"><span class="apple" role="img" aria-label="Apple"></span></div>
       </div>
       <div class="card job">
         <div class="when">Aug 2022 &ndash; present</div>
@@ -200,6 +217,7 @@ title: Abhirupa Saha
             <li>Validated designs across FDTD, FDE and INTERCONNECT, and assessed sensitivity to fabrication variation to guide fabrication runs.</li>
           </ul>
         </div>
+        <div class="logo"><img src="/assets/logos/georgiatech.svg" alt="Georgia Tech"></div>
       </div>
     </div>
 
