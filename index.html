@@ -10,6 +10,9 @@ title: Abhirupa Saha
   <meta name="description" content="Abhirupa Saha: PhD candidate at Georgia Tech designing integrated photonic switches, metalenses and inverse-design workflows for sensing. Former Apple Camera Core Tech intern.">
   <meta name="author" content="Abhirupa Saha">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
   <meta property="og:title" content="Abhirupa Saha | Silicon Photonics">
   <meta property="og:description" content="Integrated photonics, metalenses, inverse design and optical test.">
   <meta property="og:image" content="/assets/pic.png">
@@ -20,11 +23,24 @@ title: Abhirupa Saha
       --accent: #1b6270; --accent-soft: #e2f0f2; --border: #dbe4e7;
     }
     @media (prefers-color-scheme: dark) {
-      :root {
+      :root:not([data-theme="light"]) {
         --bg: #0f1719; --surface: #162124; --text: #e6eef0; --muted: #96a8ae;
         --accent: #5cc0d1; --accent-soft: #1b3338; --border: #263639;
       }
     }
+    :root[data-theme="dark"] {
+      --bg: #0f1719; --surface: #162124; --text: #e6eef0; --muted: #96a8ae;
+        --accent: #5cc0d1; --accent-soft: #1b3338; --border: #263639;
+    }
+    :root { color-scheme: light dark; }
+    :root[data-theme="light"] { color-scheme: light; }
+    :root[data-theme="dark"] { color-scheme: dark; }
+    .theme-btn {
+      background: none; border: 1px solid var(--border); color: var(--muted); border-radius: 999px;
+      width: 34px; height: 34px; cursor: pointer; font-size: 16px; line-height: 1; flex: none;
+    }
+    .theme-btn:hover { color: var(--accent); border-color: var(--accent); }
+
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
@@ -130,6 +146,7 @@ title: Abhirupa Saha
     <a class="link" href="#publications">Publications</a>
     <a class="link" href="#skills">Skills</a>
     <a class="link" href="#contact">Contact</a>
+    <button class="theme-btn" id="theme-btn" type="button" aria-label="Toggle dark/light mode" title="Toggle dark/light mode"></button>
   </div>
 </nav>
 
@@ -284,5 +301,21 @@ title: Abhirupa Saha
 
 <footer>&copy; 2026 Abhirupa Saha · Atlanta, GA</footer>
 
+<script>
+  (function () {
+    var root = document.documentElement, btn = document.getElementById('theme-btn');
+    var mq = window.matchMedia('(prefers-color-scheme: dark)');
+    function current() { return root.dataset.theme || (mq.matches ? 'dark' : 'light'); }
+    function paint() { btn.textContent = current() === 'dark' ? '\u2600' : '\u263E'; }
+    btn.addEventListener('click', function () {
+      var next = current() === 'dark' ? 'light' : 'dark';
+      root.dataset.theme = next;
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      paint();
+    });
+    if (mq.addEventListener) mq.addEventListener('change', paint);
+    paint();
+  })();
+</script>
 </body>
 </html>
