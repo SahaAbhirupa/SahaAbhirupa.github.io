@@ -1,0 +1,295 @@
+---
+layout: null
+title: Abhirupa Saha
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Abhirupa Saha | Silicon Photonics</title>
+  <meta name="description" content="Abhirupa Saha: PhD candidate at Georgia Tech designing integrated photonic switches, metalenses and inverse-design workflows for sensing. Former Apple Camera Core Tech intern.">
+  <meta name="author" content="Abhirupa Saha">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta property="og:title" content="Abhirupa Saha | Silicon Photonics">
+  <meta property="og:description" content="Integrated photonics, metalenses, inverse design and optical test.">
+  <meta property="og:image" content="/assets/pic.png">
+  <link rel="icon" href="/favicon.ico">
+  <style>
+    :root {
+      --bg: #f7f9fa; --surface: #ffffff; --text: #1c2a30; --muted: #5b6b72;
+      --accent: #1b6270; --accent-soft: #e2f0f2; --border: #dbe4e7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1719; --surface: #162124; --text: #e6eef0; --muted: #96a8ae;
+        --accent: #5cc0d1; --accent-soft: #1b3338; --border: #263639;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+
+    nav {
+      position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(8px); border-bottom: 1px solid var(--border);
+    }
+    nav .wrap { display: flex; gap: 22px; align-items: center; height: 52px; overflow-x: auto; white-space: nowrap; }
+    nav .name { font-weight: 700; color: var(--text); margin-right: auto; }
+    nav a.link { color: var(--muted); font-size: 14px; }
+    nav a.link:hover { color: var(--accent); text-decoration: none; }
+
+    .hero { padding: 64px 0 40px; display: grid; grid-template-columns: 200px 1fr; gap: 40px; align-items: center; }
+    .hero img {
+      width: 200px; height: 200px; border-radius: 50%; object-fit: cover; object-position: 30% 25%;
+      border: 4px solid var(--surface); box-shadow: 0 0 0 2px var(--accent), 0 12px 32px rgba(0,0,0,.18);
+    }
+    .eyebrow { color: var(--accent); font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { font-size: 2.8rem; line-height: 1.1; margin: 6px 0 12px; letter-spacing: -.02em; }
+    .hero p.lead { font-size: 1.1rem; color: var(--muted); margin: 0 0 20px; max-width: 56ch; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-block; padding: 9px 18px; border-radius: 999px; font-size: 14px; font-weight: 600;
+      border: 1px solid var(--accent); color: var(--accent);
+    }
+    .btn.primary { background: var(--accent); color: var(--bg); }
+    .btn:hover { text-decoration: none; opacity: .85; }
+
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 8px 0 24px; }
+    .stat { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 16px; }
+    .stat b { display: block; font-size: 1.9rem; color: var(--accent); line-height: 1.1; }
+    .stat span { font-size: 13px; color: var(--muted); }
+
+    section { padding: 36px 0; }
+    h2 {
+      font-size: 1.5rem; margin: 0 0 20px; display: flex; align-items: center; gap: 14px; letter-spacing: -.01em;
+    }
+    h2::before { content: ""; width: 36px; height: 4px; background: var(--accent); border-radius: 2px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; }
+
+    .timeline { display: grid; gap: 16px; }
+    .job { display: grid; grid-template-columns: 130px 1fr; gap: 20px; }
+    .job .when { color: var(--muted); font-size: 14px; padding-top: 22px; }
+    .job h3 { margin: 0; font-size: 1.1rem; }
+    .job h3 small { font-weight: 400; color: var(--muted); font-size: .92rem; }
+    .job ul { margin: 10px 0 0; padding-left: 20px; }
+    .job li { margin: 6px 0; }
+
+    .grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .proj h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .proj p { margin: 0; color: var(--muted); font-size: 15px; }
+    .tag { display: inline-block; font-size: 12px; background: var(--accent-soft); color: var(--accent); padding: 2px 10px; border-radius: 999px; margin: 10px 6px 0 0; }
+
+    .earlier { list-style: none; margin: 0; padding: 0; }
+    .earlier li { padding: 12px 0; border-bottom: 1px solid var(--border); display: grid; grid-template-columns: 130px 1fr; gap: 20px; }
+    .earlier li:last-child { border: 0; }
+    .earlier .when { color: var(--muted); font-size: 14px; }
+
+    .pubs { list-style: none; margin: 0; padding: 0; }
+    .pubs li { display: grid; grid-template-columns: 56px 1fr; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--border); font-size: 15px; }
+    .pubs li:last-child { border: 0; }
+    .pubs .yr { color: var(--accent); font-weight: 700; }
+    .pubs em { color: var(--text); }
+    .pubs .venue { color: var(--muted); }
+    .award { display: inline-block; font-size: 11px; font-weight: 700; background: #f5c542; color: #3a2c00; padding: 1px 8px; border-radius: 999px; margin-left: 6px; vertical-align: 1px; }
+
+    .skills { display: grid; gap: 14px; }
+    .skill { display: grid; grid-template-columns: 150px 1fr; gap: 20px; }
+    .skill b { color: var(--accent); }
+    .skill span { color: var(--muted); font-size: 15px; }
+
+    .contact { text-align: center; }
+    .contact p { color: var(--muted); max-width: 52ch; margin: 0 auto 20px; }
+    footer { padding: 28px 0 48px; text-align: center; color: var(--muted); font-size: 13px; border-top: 1px solid var(--border); }
+
+    @media (max-width: 720px) {
+      .hero { grid-template-columns: 1fr; text-align: center; justify-items: center; padding-top: 40px; }
+      .btns { justify-content: center; }
+      h1 { font-size: 2.2rem; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .grid2 { grid-template-columns: 1fr; }
+      .job, .earlier li, .skill { grid-template-columns: 1fr; gap: 4px; }
+      .job .when { padding-top: 0; }
+      nav .name { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="name" href="#top">Abhirupa Saha</a>
+    <a class="link" href="#about">About</a>
+    <a class="link" href="#experience">Experience</a>
+    <a class="link" href="#research">Research</a>
+    <a class="link" href="#publications">Publications</a>
+    <a class="link" href="#skills">Skills</a>
+    <a class="link" href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="wrap" id="top">
+
+  <header class="hero">
+    <img src="/assets/pic.png" alt="Portrait of Abhirupa Saha">
+    <div>
+      <div class="eyebrow">Silicon Photonics · Agentic AI · Optical Design &amp; Test</div>
+      <h1>Abhirupa Saha</h1>
+      <p class="lead">PhD candidate in Electrical and Computer Engineering at Georgia Tech (expected Nov 2026). I design, simulate and characterize integrated photonic components and circuits for sensing.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:abhirupasaha@gatech.edu">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/abhirupa-saha-404808111">LinkedIn</a>
+        <a class="btn" href="https://scholar.google.com/citations?hl=en&amp;user=-OBTxW8AAAAJ">Google Scholar</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><b>&gt;20 dB</b><span>extinction ratio, thermo-optic switch networks</span></div>
+    <div class="stat"><b>10&times;</b><span>smaller photonic switch footprint (90% reduction)</span></div>
+    <div class="stat"><b>&gt;80%</b><span>agreement of measured vs. vendor-claimed efficiency at Apple</span></div>
+    <div class="stat"><b>3</b><span>Best Paper Awards</span></div>
+  </div>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="card">
+      <p style="margin-top:0">My dissertation, advised by <strong>Prof. Ali Adibi</strong>, develops silicon metalens probes for optogenetic stimulation of brain tissue, integrated with thermo-optic photonic-switch networks. I work across the full loop: simulation (FDTD, FDE, INTERCONNECT), fabrication variation analysis, optical test-bench construction and measurement, and ML-driven inverse design.</p>
+      <p style="margin-bottom:0">Most recently I was a <strong>Camera Core Tech intern at Apple</strong>, leading NIR diffractive optics and test automation as lens DRI. I'm looking for roles in silicon photonics, optical design and characterization, and NIR sensing systems.</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div class="card job">
+        <div class="when">May &ndash; Aug 2025</div>
+        <div>
+          <h3>Apple <small>· Camera Core Tech Intern</small></h3>
+          <ul>
+            <li>Led NIR diffractive optics and test automation as lens DRI.</li>
+            <li>Validated prototypes with <strong>over 80% agreement</strong> between vendor-claimed and measured efficiency, attracting cross-functional collaborations and follow-on projects.</li>
+            <li>Refined measurement protocols to assess design tolerance and robustness.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card job">
+        <div class="when">Aug 2022 &ndash; present</div>
+        <div>
+          <h3>Georgia Tech <small>· Graduate Research Assistant, Photonics Research Group</small></h3>
+          <ul>
+            <li>NSF-sponsored brain-implantable probe: integrated photonic switches and metalenses that route and focus light into different brain tissues.</li>
+            <li>Reduced switch footprint <strong>tenfold</strong> while improving extinction ratio by 5&ndash;10 dB; integrated guided metalenses with thermo-optic PIC networks at <strong>&gt;20 dB</strong> extinction.</li>
+            <li>Designed a compact multi-wavelength router (MUX/DeMUX) with adjoint optimization.</li>
+            <li>Built an in-lab setup to characterize fabricated metalenses; identified polarization sensitivity that informed later designs.</li>
+            <li>Validated designs across FDTD, FDE and INTERCONNECT, and assessed sensitivity to fabrication variation to guide fabrication runs.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <h2 style="margin-top:36px">Earlier research &amp; industry</h2>
+    <div class="card">
+      <ul class="earlier">
+        <li><span class="when">May &ndash; Jul 2022</span><span><strong>Georgia Tech, Prof. Tentzeris</strong>: THz metasurface biosensors for COVID-19, fabricated in the Marcus cleanroom.</span></li>
+        <li><span class="when">Aug 2021 &ndash; May 2022</span><span><strong>Georgia Tech, Prof. Swaminathan</strong>: glass-substrate 3D heterogeneous integration with through-glass vias; designed, fabricated and packaged dual-polarized D-band antennas.</span></li>
+        <li><span class="when">Oct 2020 &ndash; May 2021</span><span><strong>IIT Bombay</strong>: AI-optimized graphene metasurfaces for virus sensing and COVID-19 gas-sensor prototypes.</span></li>
+        <li><span class="when">Jan &ndash; Aug 2020</span><span><strong>Royal Military College of Canada</strong>: silicon-on-insulator free-space Pancharatnam-Berry metasurface in Lumerical FDTD.</span></li>
+        <li><span class="when">Jun &ndash; Oct 2017</span><span><strong>University of Calcutta</strong>: phantom-based microwave stethoscope for heart rate, respiration and lung-health indicators.</span></li>
+        <li><span class="when">Jan 2016 &ndash; Jun 2017</span><span><strong>Tata Consultancy Services</strong>, Assistant System Engineer: ESQL middleware on WebSphere Message Broker.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="research">
+    <h2>Research highlights</h2>
+    <div class="grid2">
+      <div class="card proj">
+        <h3>Brain-implantable photonic probe</h3>
+        <p>Thermo-optic switch networks feed guided silicon metalenses that deliver light to targeted brain tissue for optogenetic stimulation.</p>
+        <span class="tag">Silicon photonics</span><span class="tag">Metalens</span><span class="tag">NSF</span>
+      </div>
+      <div class="card proj">
+        <h3>GenOpt: multi-wavelength router</h3>
+        <p>Compact MUX/DeMUX function designed by adjoint optimization.</p>
+        <span class="tag">Adjoint optimization</span><span class="tag">FiO/LS 2026</span>
+      </div>
+      <div class="card proj">
+        <h3>FlowLens &amp; SegMet</h3>
+        <p>Flat-lens inverse design with flow-based generative modeling, and full-surface design via classification-based segmentation.</p>
+        <span class="tag">Generative models</span><span class="tag">PyTorch</span><span class="tag">FiO 2025</span><span class="tag">CLEO 2025</span>
+      </div>
+      <div class="card proj">
+        <h3>Agentic photonic design</h3>
+        <p>Multi-agent design workflows built with Tidy3D extensions and Claude to automate simulation and optimization loops.</p>
+        <span class="tag">Agentic AI</span><span class="tag">Tidy3D</span>
+      </div>
+      <div class="card proj">
+        <h3>THz metasurface cell sensors</h3>
+        <p>Live-cell sensors with 70&ndash;80% greater sensitivity than comparison sensors, plus C-band radiation effects on cancer cells with EM tissue modeling.</p>
+        <span class="tag">THz</span><span class="tag">Biosensing</span><span class="tag">MEng thesis</span>
+      </div>
+      <div class="card proj">
+        <h3>Glass-substrate packaging</h3>
+        <p>3D heterogeneous integration via through-glass vias with dual-polarized D-band antennas.</p>
+        <span class="tag">RF</span><span class="tag">Packaging</span><span class="tag">HFSS</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>Publications &amp; presentations</h2>
+    <div class="card">
+      <ul class="pubs">
+        <li><span class="yr">2027</span><span>A. Saha and A. Adibi. <em>Ultra-compact Integrated Photonic Switching at Visible Wavelengths.</em> <span class="venue">Photonics West 2027 (forthcoming).</span></span></li>
+        <li><span class="yr">2026</span><span>S. Enjavi, R. Marzban, A. Zandi, A. Khavasi, S. Javadizadeh, H. Abiri, <strong>A. Saha</strong>, A. Adibi. <em>Squeezing Light Fields for Ultrafast Detectors and Single Photon Sources.</em> <span class="venue">META 2026, Dublin.</span></span></li>
+        <li><span class="yr">2026</span><span><strong>A. Saha.</strong> <em>Chalcogenide-state-tuned integrated photonic sensor with machine learning classification.</em> <span class="venue">Postdeadline paper, SPIE Sensors and Imaging 2026, Edinburgh.</span></span></li>
+        <li><span class="yr">2026</span><span><strong>A. Saha.</strong> <em>GenOpt: Design of Compact Multi-Wavelength Router via Adjoint Optimization.</em> <span class="venue">FiO/LS 2026, Rochester, NY.</span></span></li>
+        <li><span class="yr">2025</span><span><strong>A. Saha.</strong> <em>FlowLens: Flow-based Generative Modeling for Inverse Design of Flat Lens.</em> <span class="venue">Frontiers in Optics + Laser Science, Denver.</span></span></li>
+        <li><span class="yr">2025</span><span><strong>A. Saha.</strong> <em>SegMet: Full Surface Inverse Design using Classification-based Segmentation Algorithm.</em> <span class="venue">CLEO, Long Beach.</span></span></li>
+        <li><span class="yr">2024</span><span><strong>A. Saha</strong> and B. Gupta. <em>Multifocusing for Spatially Metasensing Live Cells.</em> <span class="venue">Poster, FiO + LS, Denver.</span></span></li>
+        <li><span class="yr">2021</span><span><strong>A. Saha</strong>, S. Sil, S. Pal, B. Gupta, P. Basak. <em>Metasensing Ovarian Cancer Cells at THz from C Band Radiation Biophysics.</em> <span class="venue">Springer OPTRONIX.</span> <span class="award">Best Paper</span></span></li>
+        <li><span class="yr">2021</span><span><strong>A. Saha</strong>, S. Sil, S. Pal, B. Gupta, P. Basak. <em>THz Meta-Atoms vs Lattice to Non-Invasively Sense MDAMB 231 Cells in Near-Field.</em> <span class="venue">Book chapter, Advances in Terahertz Technology and its Applications, Springer Nature.</span></span></li>
+        <li><span class="yr">2021</span><span><strong>A. Saha.</strong> <em>Live Ovarian Carcinoma Cell Seeded Quad AMC Leaky Metasensor.</em> <span class="venue">Poster, OSA Biophotonics Congress.</span></span></li>
+        <li><span class="yr">2020</span><span><strong>A. Saha</strong>, P. Basak, S. Pal. <em>A THz Metasurface Coated SoC for SPR Excited Carcinoma Sensing.</em> <span class="venue">IEEE ICE3.</span> <span class="award">Best Paper</span></span></li>
+        <li><span class="yr">2020</span><span><strong>A. Saha</strong>, S. Sil, S. Pal, B. Gupta, P. Basak. <em>Metasurface aided Biophysical Differentiation of Radiated Cancer Cells.</em> <span class="venue">IEEE CONECCT.</span></span></li>
+        <li><span class="yr">2019</span><span><strong>A. Saha</strong>, P. Basak, B. Gupta, S. Pal. <em>A THz Meta-sensor for Malignancy Apoptosis.</em> <span class="venue">IEEE UPCON.</span> <span class="award">Best Paper</span></span></li>
+        <li><span class="yr">2019</span><span><strong>A. Saha.</strong> <em>A THz Biodegradable Meta-sensor For Malignant Cell Drug Efficacy.</em> <span class="venue">Abstract, NANOP, Munich.</span></span></li>
+      </ul>
+    </div>
+    <h2 style="margin-top:36px">Grants &amp; honors</h2>
+    <div class="card">
+      <p style="margin:0">Corning Women in Optical Communications Travel Grant (OFC 2024) · Georgia Tech HEERF Grant (2022) · IEEE HAC SIGHT Grant, COVID-19 IR Meta Screen (2020) · RUSA travel grant (NANOP 2019)</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical expertise</h2>
+    <div class="card skills">
+      <div class="skill"><b>Photonic design</b><span>Silicon photonics, PICs, thermo-optic switches, MUX/DeMUX and routers, metalenses, metasurfaces, NIR diffractive optics, flat-lens inverse design. Lumerical FDTD/FDE/INTERCONNECT, Zemax OpticStudio, COMSOL, MEEP; FDTD, FEM and RCWA solvers.</span></div>
+      <div class="skill"><b>Fabrication &amp; test</b><span>Photolithography, EBL, ALD, maskless lithography, Plasma-Therm ICP etching, AFM, SEM, metrology; optical test setups, polarization measurements, device characterization.</span></div>
+      <div class="skill"><b>RF &amp; packaging</b><span>Microwave and D-band antenna design, Ansys HFSS, CST, EMI/EMC, glass-substrate packaging, 3D heterogeneous integration, hardware/software co-design.</span></div>
+      <div class="skill"><b>Software &amp; ML</b><span>Python, PyTorch, MATLAB, C, Git, test automation; deep learning, generative models and computer vision for inverse design; agentic design of systems.</span></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 style="justify-content:center">Get in touch</h2>
+    <p>Interested in silicon photonics, optical characterization, NIR sensing or systems integration? I'd love to hear from you.</p>
+    <div class="btns" style="justify-content:center">
+      <a class="btn primary" href="mailto:abhirupasaha@gatech.edu">abhirupasaha@gatech.edu</a>
+      <a class="btn" href="https://www.linkedin.com/in/abhirupa-saha-404808111">LinkedIn</a>
+    </div>
+  </section>
+
+</div>
+
+<footer>&copy; 2026 Abhirupa Saha · Atlanta, GA</footer>
+
+</body>
+</html>
